@@ -1,0 +1,5 @@
+# Local secrets
+src/configs/local_api_config.json
+src/visualizations
+src/cache
+src/__pycache__
